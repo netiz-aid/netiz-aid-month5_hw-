@@ -7,6 +7,7 @@ from .views import (
     ProductDetailView,
     ReviewListCreateView,
     ReviewDetailView,
+    ProductReviewsView,
 )
 
 
@@ -15,6 +16,7 @@ urlpatterns = [
     path('categories/<int:id>/', CategoryDetailView.as_view()),
 
     path('products/', ProductListCreateView.as_view()),
+    path('products/reviews/', ProductReviewsView.as_view()),
     path('products/<int:id>/', ProductDetailView.as_view()),
 
     path('reviews/', ReviewListCreateView.as_view()),
