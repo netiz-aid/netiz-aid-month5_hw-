@@ -33,7 +33,11 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
+<<<<<<< HEAD
 set -gx VIRTUAL_ENV /home/aidarfgffg/Desktop/blog_api/venv
+=======
+set -gx VIRTUAL_ENV /home/aidarfgffg/Desktop/Project_HW_Shop_api/shop_api/venv
+>>>>>>> b69a195e7a69ab01691439be5906192853250f79
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/"bin $PATH

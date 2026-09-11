@@ -9,7 +9,11 @@ alias deactivate 'test $?_OLD_VIRTUAL_PATH != 0 && setenv PATH "$_OLD_VIRTUAL_PA
 # Unset irrelevant variables.
 deactivate nondestructive
 
+<<<<<<< HEAD
 setenv VIRTUAL_ENV /home/aidarfgffg/Desktop/blog_api/venv
+=======
+setenv VIRTUAL_ENV /home/aidarfgffg/Desktop/Project_HW_Shop_api/shop_api/venv
+>>>>>>> b69a195e7a69ab01691439be5906192853250f79
 
 set _OLD_VIRTUAL_PATH="$PATH"
 setenv PATH "$VIRTUAL_ENV/"bin":$PATH"

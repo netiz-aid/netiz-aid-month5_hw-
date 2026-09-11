@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 #!/home/aidarfgffg/Desktop/blog_api/venv/bin/python3
+=======
+#!/home/aidarfgffg/Desktop/Project_HW_Shop_api/shop_api/venv/bin/python3
+>>>>>>> b69a195e7a69ab01691439be5906192853250f79
 # -*- coding: utf-8 -*-
 import re
 import sys
